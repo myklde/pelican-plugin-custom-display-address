@@ -1,3 +1,4 @@
+
 {
     "id": "custom-display-address",
     "name": "Custom Display Address",
@@ -14,5 +15,6 @@
     ],
     "panel_version": "^1.0.0",
     "api_version": 1,
-    "composer_packages": []
+    "composer_packages": [],
+    "update_url": "https://pelican.dev/plugins/custom-display-address/update.json"
 }
